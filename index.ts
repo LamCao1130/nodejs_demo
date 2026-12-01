@@ -2,7 +2,7 @@ import "dotenv/config";
 import express from "express";
 import router from "./router.js";
 import cors from "cors";
-import { errorHandler, notFoundHandler } from "./service/AppError.js";
+import { errorHandler, notFoundHandler } from "./service/AppError.ts";
 
 const app = express();
 
